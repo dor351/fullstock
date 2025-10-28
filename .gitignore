@@ -1,0 +1,10 @@
+# fullstock .gitignore
+node_modules
+dist
+build
+.env
+.env.*
+*.log
+.DS_Store
+client/.env*
+server/.env*
